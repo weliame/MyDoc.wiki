@@ -1,0 +1,1 @@
+Some documents about autoit
