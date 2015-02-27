@@ -1,1 +1,0 @@
-Some documentation about java.
