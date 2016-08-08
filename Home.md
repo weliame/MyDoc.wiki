@@ -1,3 +1,3 @@
 Welcome to the MyDoc wiki!
 
-[GO](go.md)
+[GO](go)
