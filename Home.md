@@ -1,4 +1,5 @@
 Welcome to the MyDoc wiki!
 
-[GO](go)
+[GO](go) 
+
 [Atom](atom)
