@@ -1,10 +1,10 @@
 ### push init local repo to remote url
 git remote add origin http://giturl.of.youself  
-### 查看当前remote url及remote branch
+### get current remote url and remote branch
 git remote show origin
 ### config remote url
 git remote set-url origin http://newgiturl.of.youself
-### 基于远程的origin/abranch 创建本地的 abranch
+### create a new local branch base on a remote branch
 git checkout -b abranch origin/abranch  
 ### current branch set up to track remote branch abranch from origin
 git branch -u origin/abranch
@@ -40,7 +40,7 @@ git log —-stat
 git log --pretty=format:"%h - %an, %ar : %s” 
 ### to show committed tree
 git log --pretty=format:"%h %s" -—graph 
-### Git Diff
+### git Diff
 git diff master dev filename    # compare the filename in master and dev branch, master as source, filename in dev is the new one
 ### check out specify file from other local branch
 git checkout master -- filepath
