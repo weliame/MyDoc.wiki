@@ -1,1 +1,1 @@
-[Execute more xml files in parallel](testng_in_parallel)
+[Execute more xml files in parallel](Testng In Parallel)
