@@ -24,3 +24,6 @@ Welcome to the MyDoc wiki!
 
 [TestNG](testng)
 
+## Miscellaneous
+
+[Interview](interview)
