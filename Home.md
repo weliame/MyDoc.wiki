@@ -15,4 +15,8 @@ Welcome to the MyDoc wiki!
 
 [Recipes](recipes)
 
+## SCM
+
+[Git](git)
+
 
