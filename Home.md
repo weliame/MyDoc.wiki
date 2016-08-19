@@ -27,3 +27,5 @@ Welcome to the MyDoc wiki!
 ## Miscellaneous
 
 [Interview](interview)
+
+[Reference](reference)
