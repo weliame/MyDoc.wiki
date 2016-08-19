@@ -2,7 +2,7 @@ Some documents about autoit
 
 # autoit4java
 
-## Download
+## * Download
 
 https://code.google.com/p/autoitx4java/
 
