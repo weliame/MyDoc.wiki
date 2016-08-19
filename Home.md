@@ -19,4 +19,6 @@ Welcome to the MyDoc wiki!
 
 [Git](git)
 
+## Automation
+[AutoIt](autoit)
 
