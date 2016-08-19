@@ -13,4 +13,6 @@ Welcome to the MyDoc wiki!
 
 [Redux](redux)
 
+[Recipes](recipes)
+
 
