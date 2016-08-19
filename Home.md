@@ -1,4 +1,16 @@
 Welcome to the MyDoc wiki!
 
-[GO](go) 
+## Editor
 [Atom](atom)
+
+[VIM](vim)
+
+## Back-End
+[GO](go)
+
+## Front-End
+[React](react)
+
+[Redux](redux)
+
+
