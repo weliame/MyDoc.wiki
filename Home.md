@@ -22,3 +22,5 @@ Welcome to the MyDoc wiki!
 ## Automation
 [AutoIt](autoit)
 
+[TestNG](testng)
+
