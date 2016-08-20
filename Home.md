@@ -29,3 +29,7 @@ Welcome to the MyDoc wiki!
 [Interview](interview)
 
 [Reference](reference)
+
+## Business
+
+[Advertising](Advertisint)
