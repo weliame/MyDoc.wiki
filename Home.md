@@ -32,4 +32,4 @@ Welcome to the MyDoc wiki!
 
 ## Business
 
-[Advertising](Advertisint)
+[Advertising](Advertising)
