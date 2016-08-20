@@ -1,0 +1,3 @@
+**Hybrid Linear Digital Ad-Scheduler (HyLDA)** -- a program that enables premium video publishers to plan, optimize and manage live content using a combination of spot scheduling and dynamic ad insertion.
+
+**Upfront** -- In the North American television industry, an upfront is a group of gatherings hosted at the start of important advertising sales periods by television network executives, attended by the press and major advertisers.
