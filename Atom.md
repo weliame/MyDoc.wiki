@@ -57,3 +57,5 @@ ctrl + shift + m : markdown preview
 ctrl + m : Go to matching bracket ()
 
 ctrl+alt+m : Select code inside matching brackets
+
+cmd + w : quick close current tab
