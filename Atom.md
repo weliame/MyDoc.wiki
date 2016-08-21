@@ -18,6 +18,10 @@ cursor-history : ctrl+i, ctrl+o go/back to cursor position history
 
 dash : ctrl + h to show 150+ API documentation sets from many languages and frameworks
 
+fuzzy-finder : quick find file
+
+open-in-browsers
+
 terminal-status (optional)
 
 linter-ruby : check ruby code error on save
