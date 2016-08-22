@@ -44,3 +44,15 @@ git log --pretty=format:"%h %s" -—graph
 git diff master dev filename    # compare the filename in master and dev branch, master as source, filename in dev is the new one
 ### check out specify file from other local branch
 git checkout master -- filepath
+### Exclude local file
+If you ever want to ignore a file from git, but don't want to add it to the .gitignore file, you can do it on your local copy by adding it to the file ".git/info/exclude"
+
+Setup an alias to do so, just add this to your .gitconfig file under the [alias] section
+```
+[alias]
+exclude = !sh -c 'echo "$1" >> .git/info/exclude' -
+```
+Then you can execute:
+```
+git exclude SOME_FILE
+```
