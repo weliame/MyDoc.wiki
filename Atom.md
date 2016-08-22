@@ -52,8 +52,6 @@ cmd + b : browse list of open files
 
 cmd + w : quick close current tab
 
-ctrl + shift + m : markdown preview
-
 ctrl + m : Go to matching bracket ()
 
 ctrl + g : quick go to line
@@ -61,6 +59,8 @@ ctrl + g : quick go to line
 ctrl+i, ctrl+o go/back to cursor position history
 
 shift + cmd + p : atom command palette
+
+ctrl + shift + m : markdown preview
 
 alt + shift + s : show available code snippets
 
