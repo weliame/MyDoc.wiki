@@ -50,16 +50,18 @@ cmd + r : find variable or function in current file
 
 cmd + b : browse list of open files
 
-ctrl + g : quick go to line
-
-shift + cmd + p : atom command palette
-
-alt + shift + s : show available code snippets
+cmd + w : quick close current tab
 
 ctrl + shift + m : markdown preview
 
 ctrl + m : Go to matching bracket ()
 
-ctrl+alt+m : Select code inside matching brackets
+ctrl + g : quick go to line
 
-cmd + w : quick close current tab
+ctrl+i, ctrl+o go/back to cursor position history
+
+shift + cmd + p : atom command palette
+
+alt + shift + s : show available code snippets
+
+ctrl+alt+m : Select code inside matching brackets
