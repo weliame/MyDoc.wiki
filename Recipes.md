@@ -31,3 +31,9 @@ a closure is an inner object which has access to all of the variables available 
 *  [How does 'this' work](http://stackoverflow.com/questions/3127429/how-does-the-this-keyword-work)
 *  CDN in js
 *  AMD in JS
+* module.export, export default, exports.module
+  Suppose we have src/grid_component.jsx, a GridComponent is defined in this file,
+  if use exports.module = GridComponent, we can import as, const GridComponent = require('./src/grid_component.jsx')  
+  if export default GridComponent, we can import as, const GridComponent = require('./src/grid_component.jsx').default  
+  if a node package grid-pkg contains GridComponent, we can import as, const GridComponent = require('grid-pkg').GridComponent  
+  
