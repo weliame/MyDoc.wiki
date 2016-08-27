@@ -60,10 +60,12 @@ ctrl + g : quick go to line
 
 ctrl+i, ctrl+o go/back to cursor position history
 
-shift + cmd + p : atom command palette
+cmd + shift + p : atom command palette
 
 ctrl + shift + m : markdown preview
 
 alt + shift + s : show available code snippets
 
-ctrl+alt+m : Select code inside matching brackets
+ctrl + alt + m : Select code inside matching brackets
+
+cmd + alt + <- / -> : Cursor history, cursor back / forward 
