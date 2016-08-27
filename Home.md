@@ -8,6 +8,8 @@ Welcome to the MyDoc wiki!
 ## Back-End
 [GO](go)
 
+[Ruby On Rails](Ruby On Rails)
+
 ## Front-End
 [React](react)
 
