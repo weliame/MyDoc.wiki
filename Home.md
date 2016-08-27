@@ -15,7 +15,7 @@ Welcome to the MyDoc wiki!
 
 [Recipes](recipes)
 
-[3rd Party Packages]{3rd party packages}
+[3rd Party Packages](3rd party packages)
 
 ## VCs
 
