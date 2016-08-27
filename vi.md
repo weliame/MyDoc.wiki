@@ -4,7 +4,7 @@
   k [or up-arrow]	move cursor up one line  
   h or <Backspace> [or left-arrow] move cursor left one character  
   l or <Space> [or right-arrow]	move cursor right one character  
-* 0 (zero) move cursor to start of current line
+* 0 (zero) move cursor to start of current line  
   $	move cursor to end of current line  
 * w	move cursor to beginning of next word  
   b	move cursor back to beginning of preceding word  
