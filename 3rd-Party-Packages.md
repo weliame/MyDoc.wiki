@@ -1,1 +1,1 @@
-[wallaby.js](https://wallabyjs.com/) -- It reports code coverage and other results directly to your code editor, immediately as you change your code
+[wallaby.js](https://wallabyjs.com/) -- It reports code coverage and other results directly to your code editor, immediately as you change your code (Need payment)
