@@ -11,3 +11,10 @@
 * :0<Return> or 1G	move cursor to first line in file  
   :n<Return> or nG	move cursor to line n  
   :$<Return> or G	move cursor to last line in file  
+* u     undo
+
+## Copy and Paste
+
+yy	copy (yank, cut) the current line into the buffer
+Nyy or yNy	copy (yank, cut) the next N lines, including the current line, into the buffer
+p	put (paste) the line(s) in the buffer into the text after the current line
