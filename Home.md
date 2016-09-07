@@ -1,5 +1,8 @@
 Welcome to the MyDoc wiki!
 
+## OS
+[Mac OSX EI Capitan](Mac OSX EI Capitan)
+
 ## Editor
 [Atom](atom)
 
