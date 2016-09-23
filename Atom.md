@@ -46,6 +46,10 @@ linter-golinter
 
 ## KeyMap
 
+alt + t : git time machine, show commit time history
+
+cmd + number : change tab, from 1 to 9
+
 cmd + t / cmd + p : find file by file name/path in current project
 
 cmd + r : find variable or function in current file
@@ -60,12 +64,18 @@ ctrl + g : quick go to line
 
 ctrl+i, ctrl+o go/back to cursor position history
 
-cmd + shift + p : atom command palette
-
-ctrl + shift + m : markdown preview
+-----------------------------------------------------
 
 alt + shift + s : show available code snippets
 
-ctrl + alt + m : Select code inside matching brackets
+cmd + shift + p : atom command palette
+
+cmd + shift + \ : trigger tree view of current file
 
 cmd + alt + <- / -> : Cursor history, cursor back / forward 
+
+ctrl + shift + m : markdown preview
+
+ctrl + alt + m : Select code inside matching brackets
+
+ctrl + alt + o : 
