@@ -7,3 +7,11 @@ This is because EI Capitan has a protection mode. Only /usr/local is open permit
 csrutil disable
 reboot
 ```
+
+* Show hidden files 
+```
+defaults write com.apple.finder AppleShowAllFiles YES
+
+killall Finder
+```
+then, option + right click, relaunch
