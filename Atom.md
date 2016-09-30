@@ -28,21 +28,20 @@ symbol-gen : Generate symbols with cmd-alt-g so you can fuzzy search for symbols
 
 terminal-status (optional)
 
-linter-ruby : check ruby code error on save
+standard-formatter: plugin to use semistandard-format  
+npm install -g semistandard-format : semistandard-format is used by standard-formatter  
+linter-eslint : check es code error on save  
+Above three packages will combine to provide a better formatter.  
 
-linter-eslint : check es code error on save
-
-linter-jsonlint
-
-linter-csslint
-
-linter-jshint
+linter-csslint : check css lint
 
 linter-javac
 
 linter-xmllint
 
 linter-golinter
+
+linter-ruby : check ruby code error on save
 
 ## KeyMap
 
