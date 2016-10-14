@@ -22,6 +22,8 @@ Welcome to the MyDoc wiki!
 
 [3rd Party Packages](3rd party packages)
 
+[GUI cover rate with istanbul](GUI cover rate with istanbul)
+
 ## VCs
 
 [Git](git)
