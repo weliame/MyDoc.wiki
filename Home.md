@@ -24,6 +24,8 @@ Welcome to the MyDoc wiki!
 
 [GUI cover rate with istanbul](GUI cover rate with istanbul)
 
+[Enzyme examples](Enzyme examples)
+
 ## VCs
 
 [Git](git)
