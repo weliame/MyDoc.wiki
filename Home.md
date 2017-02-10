@@ -35,6 +35,8 @@ Welcome to the MyDoc wiki!
 
 [TestNG](testng)
 
+[Selenium](get login info from cookie)
+
 ## Miscellaneous
 
 [Interview](interview)
