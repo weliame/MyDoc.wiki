@@ -43,6 +43,8 @@ Welcome to the MyDoc wiki!
 
 [Reference](reference)
 
+[CHANGELOG](changelog)
+
 ## Business
 
 [Advertising](Advertising)
