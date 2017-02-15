@@ -7,6 +7,7 @@ A template of change log, better named as 'CHANGELOG.md'
 ### New Features
 * Added tooltip component
 * Added workflow component
+
 ### Bug Fixed
 * Fixed tooltip double click
 * Fixed multiple request
