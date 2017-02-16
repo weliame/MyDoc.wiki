@@ -8,6 +8,9 @@ http://www.perf-tooling.today/tools Another perf-tool set web site
 
 **Front-end perf requirement**
 
+* Breakdown page time
+  Full page time -> Front-end loading time -> A specify component(grid) loading time -> Function time in this component
+
 * Auto-gather JS/CSS/Media(image, docs) timeline
 
 * Scan out unused CSS/JS
@@ -30,6 +33,8 @@ https://github.com/Comcast/Surf-N-Perf
 
 https://github.com/macbre/phantomas
 
+https://github.com/addyosmani/timing.js
+
 https://github.com/axemclion/perfjankie
 
 http://speedgun.io/#?uuid=fba998ae-3419-49b6-8756-e049289487ec
@@ -41,3 +46,6 @@ https://github.com/GoogleChrome/big-rig
 https://github.com/macbre/analyze-css
 
 https://github.com/gmetais/unusedjs
+
+https://github.com/jakubpawlowicz/clean-css
+
