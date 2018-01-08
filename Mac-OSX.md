@@ -15,3 +15,16 @@ defaults write com.apple.finder AppleShowAllFiles YES
 killall Finder
 ```
 then, option + right click, relaunch
+
+* Show command duration
+```
+time ls -alr
+```
+
+output 
+
+```
+real	0m0.033s
+user	0m0.002s
+sys	0m0.004s
+```
