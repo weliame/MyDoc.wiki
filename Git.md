@@ -1,10 +1,12 @@
 ### Update your fork with the forked repo
+```
 git remote add upstream git@theRemoteForkedGitRepo.git
 git fetch upstream
 git merge upstream/master master
+```
 
 ### Push init local repo to remote repo
-git remote add origin http://giturl.of.youself  
+`git remote add origin http://giturl.of.youself` 
 
 ### Get current remote url and remote branch
 git remote show origin
