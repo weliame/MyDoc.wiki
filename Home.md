@@ -12,7 +12,7 @@ Welcome to the MyDoc wiki!
 ## Back-End
 [GO](go)
 
-[Ruby On Rails](Ruby On Rails)
+[Ruby On Rails](Ruby-On-Rails)
 
 ## Front-End
 [React](react)
@@ -21,13 +21,13 @@ Welcome to the MyDoc wiki!
 
 [Recipes](recipes)
 
-[3rd Party Packages](3rd party packages)
+[3rd Party Packages](3rd-party-packages)
 
-[GUI cover rate with istanbul](GUI cover rate with istanbul)
+[GUI cover rate with istanbul](GUI-cover-rate-with-istanbul)
 
-[Enzyme examples](Enzyme examples)
+[Enzyme examples](Enzyme-examples)
 
-[Node project from zero](Node project from zero)
+[Node project from zero](Node-project-from-zero)
 
 ## VCs
 
@@ -38,7 +38,7 @@ Welcome to the MyDoc wiki!
 
 [TestNG](testng)
 
-[Selenium](get login info from cookie)
+[Selenium login with cookie](get-login-info-from-cookie)
 
 ## Miscellaneous
 
@@ -54,4 +54,4 @@ Welcome to the MyDoc wiki!
 
 ## Better Site & Community
 
-[Site & Community](site & community)
+[Site & Community](Site-&-Community)
