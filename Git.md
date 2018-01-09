@@ -3,63 +3,72 @@ git remote add upstream git@theRemoteForkedGitRepo.git
 git fetch upstream
 git merge upstream/master master
 
-### push init local repo to remote url
+### Push init local repo to remote repo
 git remote add origin http://giturl.of.youself  
 
-### get current remote url and remote branch
+### Get current remote url and remote branch
 git remote show origin
 
-### config remote url
+### Configure remote url
 git remote set-url origin http://newgiturl.of.youself
 
-### create a new local branch base on a remote branch
+### Create a new local branch base on a remote branch
 git checkout -b abranch origin/abranch  
 
-### current branch set up to track remote branch abranch from origin
+### Set up current branch  to track remote branch `abranch` from origin
 git branch -u origin/abranch
 
-### 删除远程的branch
+### Delete remote branch
 git push origin :your_branch_name 
 
-### 删除远程的branch
+### Delete remote branch
 git push origin --delete d_new_front_partner 
 
-### ignore committed file’s modification
+### Ignore committed file’s modification
 git update-index --assume-unchanged filename   
  
-### basic push and pull
+### Basic push and pull
 git pull origin yqwu   
 
 git push origin yqwu
 
 git checkout abranch
 
-### merge master to abranch
+### Merge master to `abranch`
 git checkout abranch
 
 git merge master  
-### show recent commit summary
-git show  
-### show log about the id
-git show commit_id  
-### show all files about a commit
+
+### Show recent commit summary
+git show
+
+### Show log about the id
+git show commit_id
+
+### Show all files about a commit
 git show --pretty="format:" --name-only commit_id  
 
-### show all commit summary
-git log   
-### show log of each commit and it’s committed message
-git log --pretty=oneline  (oneline,short,full,fuller) 
-### show log of each commit message and committed files
-git log —-stat 
-### to show log as formatter
+### Show all commit summary
+git log
+
+### Show log of each commit and it’s committed message
+git log --pretty=oneline  (oneline,short,full,fuller)
+
+### Show log of each commit message and committed files
+git log —-stat
+
+### Show log as formatter
 git log --pretty=format:"%h - %an, %ar : %s” 
-### to show committed tree
+
+### Show committed tree
 git log --pretty=format:"%h %s" -—graph 
 
-### git Diff
+### Git Diff
 git diff master dev filename    # compare the filename in master and dev branch, master as source, filename in dev is the new one
-### check out specify file from other local branch
+
+### Check out specify file from other local branch
 git checkout master -- filepath
+
 ### Exclude local file
 If you ever want to ignore a file from git, but don't want to add it to the .gitignore file, you can do it on your local copy by adding it to the file ".git/info/exclude"
 
