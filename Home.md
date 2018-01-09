@@ -2,7 +2,7 @@ Welcome to the MyDoc wiki!
 
 ## OS
 
-[Mac OSX](Mac_Osx)
+[Mac OSX](Mac Osx)
 
 ## Editor
 [Atom](atom)
