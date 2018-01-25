@@ -20,3 +20,21 @@ npm init
 npm version minor  // Update the version from 0.0.0 to 0.1.0.
 
 ```
+
+## Set project folders
+```
+.
+├── .gitignore
+├── .npmrc
+├── README.md
+├── package.json
+├── src
+│   └── app
+│       ├── assets
+│       ├── components
+│       ├── containers
+│       ├── index.js
+│       ├── utils
+│       └── views
+└── yarn.lock
+```
