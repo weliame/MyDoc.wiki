@@ -10,6 +10,8 @@ cursor-history : ctrl+i, ctrl+o go/back to cursor position history
 
 dash : ctrl + h to show 150+ API documentation sets from many languages and frameworks
 
+docblockr: a helper package for writing code blocker comments
+
 fuzzy-finder : quick find file
 
 go-outline : for go lang outline
@@ -22,7 +24,7 @@ open-in-browsers
 
 react
 
-seti-icons
+file-icons
 
 symbol-gen : Generate symbols with cmd-alt-g so you can fuzzy search for symbols across your project. (don't know how to use)
 
