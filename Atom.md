@@ -18,9 +18,13 @@ go-outline : for go lang outline
 
 git-line : ctrl+alt+cmd+b  tooltip with git-blame information about current line
 
+highlight-selected: highlights the current work selected when double clicking
+
 markdown-preview-enhanced
 
 open-in-browsers
+
+pigments: a package to display colors in project and files
 
 react
 
