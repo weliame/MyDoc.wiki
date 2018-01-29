@@ -1,16 +1,26 @@
 ## Package
 
+react
+
+autocomplete-modules
+
+docblockr: a helper package for writing code blocker comments
+
+sublime-style-column-selection
+
+pigments: a package to display colors in project and files
+
+file-icons
+
+open-in-browsers
+
 activate-power-mode
 
 atom-beautify
 
-column-select
-
 cursor-history : ctrl+i, ctrl+o go/back to cursor position history
 
 dash : ctrl + h to show 150+ API documentation sets from many languages and frameworks
-
-docblockr: a helper package for writing code blocker comments
 
 fuzzy-finder : quick find file
 
@@ -21,14 +31,6 @@ git-line : ctrl+alt+cmd+b  tooltip with git-blame information about current line
 highlight-selected: highlights the current work selected when double clicking
 
 markdown-preview-enhanced
-
-open-in-browsers
-
-pigments: a package to display colors in project and files
-
-react
-
-file-icons
 
 symbol-gen : Generate symbols with cmd-alt-g so you can fuzzy search for symbols across your project. (don't know how to use)
 
