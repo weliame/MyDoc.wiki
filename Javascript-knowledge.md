@@ -1,4 +1,4 @@
-### standard function to check for null, undefined, or blank variables in JavaScript?
+### JavaScript, check for null, undefined, or blank variables?
 ```
 if( value ) {
 }
