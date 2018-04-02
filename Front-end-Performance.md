@@ -54,3 +54,10 @@ https://github.com/gmetais/unusedjs
 https://github.com/jakubpawlowicz/clean-css
 
 https://github.com/purifycss/purifycss
+
+*** 
+2018.3.30 
+
+https://github.com/ebidel/appmetrics.js
+
+https://github.com/zeman/perfmap   an interesting tool to show performance heatmap in the browser page
